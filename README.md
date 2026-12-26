@@ -27,7 +27,8 @@ Soy **egresado de Derecho de la Universidad Libre** y estudiante de la **Maestr�
 
 ## 🎯 Áreas de interés
 
-```n🏛  Derecho Administrativo
+```
+🏛  Derecho Administrativo
 📋  Derecho Constitucional
 🤝  Derecho Laboral
 🔍  Derecho Procesal
