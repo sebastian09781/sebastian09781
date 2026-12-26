@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:1A1A1A,100:AC3333&height=210&section=header&text=Juan%20Sebasti%C3%A1n%20Rodr%C3%ADguez%20Casas&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=Egresado%20de%20Derecho%20%20%7C%20Judicante%20Consejo%20de%20Estado%20%7C%20Universidad%20Libre&descSize=15&descAlignY=58&descColor=E3E3E3" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:1A1A1A,100:AC3333&height=210&section=header&text=Juan%20Sebasti%C3%A1n%20Rodr%C3%ADguez%20Casas&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=Egresado%20de%20Derecho%20%C2%B7%20Maestrante%20en%20Derecho%20Administrativo&descSize=15&descAlignY=58&descColor=E3E3E3" />
 
 <br/>
 
@@ -19,21 +19,19 @@
 
 ## 👤 Sobre mí
 
-Soy **egresado de Derecho de la Universidad Libre de Colombia**, actualmente realizando mi **judicatura en el Consejo de Estado — Sección Primera**. Me apasionan el Derecho Administrativo, la investigación sociojurídica, la educación y la tecnología como herramienta de transformación social.
-
-Creo que el conocimiento jurídico y las herramientas digitales pueden trabajar juntos para democratizar el acceso a la justicia y potenciar el activismo ciudadano. Por eso, además de mi formación legal, me encuentro en constante aprendizaje del mundo del código.
+Soy **egresado de Derecho de la Universidad Libre** y estudiante de la **Maestría en Derecho Administrativo**. Fui judicante en la Sección Primera del Consejo de Estado y monitor estudiantil. He trabajado en análisis de expedientes y providencias, apoyo a la sustanciación y sistematización de información jurídica con herramientas digitales e IA.
 
 > *"El Derecho sin tecnología pierde alcance; la tecnología sin Derecho pierde rumbo."*
 
 ---
 
-## 🎯 Áreas de Especialización
+## 🎯 Áreas de interés
 
-```
-🏛️  Derecho Administrativo        ⚖️  Derecho Laboral
-📋  Derecho Constitucional         🔍  Derecho Procesal
-💡  LegalTech / Derecho Digital    🎓  Investigación Sociojurídica
-🤝  Participación Ciudadana        📢  Activismo Juvenil
+```n🏛  Derecho Administrativo
+📋  Derecho Constitucional
+🤝  Derecho Laboral
+🔍  Derecho Procesal
+💡  LegalTech e IA
 ```
 
 ---
