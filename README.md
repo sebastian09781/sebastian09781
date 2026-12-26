@@ -1,17 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:1A1A1A,100:AC3333&height=210&section=header&text=Juan%20Sebasti%C3%A1n%20Rodr%C3%ADguez%20Casas&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=Egresado%20de%20Derecho%20%C2%B7%20Maestrante%20en%20Derecho%20Administrativo&descSize=15&descAlignY=58&descColor=E3E3E3" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:1A1A1A,100:AC3333&height=130&section=header&text=Juan%20Sebasti%C3%A1n%20Rodr%C3%ADguez%20Casas&fontSize=34&fontColor=FFFFFF&fontAlignY=42&desc=Egresado%20de%20Derecho%20%C2%B7%20Maestrante%20en%20Derecho%20Administrativo&descSize=15&descAlignY=72&descColor=E3E3E3" />
 
-<br/>
-
-[![Portafolio Web](https://img.shields.io/badge/🌐%20Portafolio%20Web-sebastian--09781.blogspot.com-AC3333?style=for-the-badge&labelColor=000000&logoColor=white)](https://sebastian-09781.blogspot.com/)
-[![Linktree](https://img.shields.io/badge/🌿%20Linktree-sebastian09781-1A1A1A?style=for-the-badge&logoColor=white)](https://linktr.ee/sebastian09781)
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sebastian09781/)
-[![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sebastian09781/)
-[![Bogotá 🇨🇴](https://img.shields.io/badge/📍%20Bogotá-Colombia-5E5E5E?style=for-the-badge)](https://es.wikipedia.org/wiki/Bogot%C3%A1)
+[![Portafolio](https://img.shields.io/badge/Portafolio-1A1A1A?style=for-the-badge&logo=blogger&logoColor=white)](https://sebastian-09781.blogspot.com/)
+[![Linktree](https://img.shields.io/badge/Linktree-1A1A1A?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/sebastian09781)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1A1A1A?style=for-the-badge)](https://www.linkedin.com/in/sebastian09781/)
+[![Instagram](https://img.shields.io/badge/Instagram-1A1A1A?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sebastian09781/)
 
 </div>
 
